@@ -40,6 +40,7 @@ A curated list of iPhone and iPad apps for learning languages — from **Zhuyin/
 - [Duolingo](https://apps.apple.com/app/id570060128) - Popular free gamified language courses.
 - [Anki (AnkiMobile)](https://apps.apple.com/app/id373493387) - Spaced-repetition flashcards; one-time purchase on iOS.
 - [Drops](https://apps.apple.com/app/id939542902) - Visual vocabulary practice across many languages.
+- [BrioVocab](https://apps.apple.com/app/id6793255945) - Free French vocabulary practice with illustrated A1-B2 word sets, custom words, spelling and pronunciation exercises, and personalized spaced-repetition scheduling; no subscriptions or in-app purchases.
 - [Wordmate](https://apps.apple.com/app/id6789917808) - Pay-once vocabulary practice across 44 languages with examples, a Home Screen widget, and Apple Watch support; no account, tracking, ads, or subscription. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/wordmate.html)
 - [DailyMate](https://apps.apple.com/app/id6790418321) - Pay-once practice for 8,400 useful phrases across 47 languages on iPhone, iPad, widgets, and Apple Watch. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/dailymate.html)
 
