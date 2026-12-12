@@ -42,6 +42,7 @@ A curated list of iPhone and iPad apps for learning languages — from **Zhuyin/
 - [Drops](https://apps.apple.com/app/id939542902) - Visual vocabulary practice across many languages.
 - [Wordmate](https://apps.apple.com/app/id6789917808) - Pay-once vocabulary practice across 44 languages with examples, a Home Screen widget, and Apple Watch support; no account, tracking, ads, or subscription. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/wordmate.html)
 - [DailyMate](https://apps.apple.com/app/id6790418321) - Pay-once practice for 8,400 useful phrases across 47 languages on iPhone, iPad, widgets, and Apple Watch. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/dailymate.html)
+- [Parle Français](https://apps.apple.com/app/id6761505050) - Replay French dialogue line by line and record replies. Four missions and 35 sounds are free, with a subscription for the full course.
 
 ## Notes
 
