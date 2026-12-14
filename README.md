@@ -34,6 +34,7 @@ A curated list of iPhone and iPad apps for learning languages — from **Zhuyin/
 
 - [Magoosh](https://apps.apple.com/app/id6443843960) - Test-prep lessons and practice for standardized exams.
 - [Aim990](https://apps.apple.com/app/id6784974530) - A 30-day TOEIC L&R-style study plan with a weakness engine; works offline. Independent study app, not affiliated with or endorsed by ETS; no score guaranteed. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/aim990.html)
+- [JLPT Read](https://apps.apple.com/app/id6831105301) - Graded Japanese stories for JLPT N5–N1 with optional furigana, audio and comprehension quizzes; free tier with optional in-app purchases.
 
 ## General Language Learning
 
